@@ -32,8 +32,8 @@ pipeline {
         stage('Test Canary') {
             steps {
                 echo 'Тестирование canary-версии...'
-                sh 'sleep 10'
-                sh 'curl -f http://localhost:8081 || exit 1'
+                sh 'sleep 30'
+                sh 'curl -f http://192.168.0.1:8081 || exit 1'
             }
         }
         stage('Promote') {
